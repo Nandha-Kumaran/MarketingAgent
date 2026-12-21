@@ -1,98 +1,184 @@
 # Nivrelo Apollo sequences (drafts, not live)
 
-Status: **waiting for Apollo to be connected and for the founder's go-ahead.** Nothing here sends until
-the founder approves each sequence by name.
+Status: **inactive in Apollo. Nothing here sends until Nandha approves each sequence by name.**
+Apollo credits: only for Fit 4 or 5 leads due within 3 working days, one contact per company
+(see "Credit friendly" in AGENT.md). Never spend credits without Nandha approving an amount.
 
-Sending mailbox: nivrelostudio@gmail.com (connected inside Apollo by the founder).
-Daily cap: 15 new contacts a day across all three sequences (roadmap: 10–20 personalised emails a day).
-Keep it low for the first 2 weeks so a new Gmail mailbox doesn't land in spam.
-Schedule: weekdays, 9:30 AM–5:30 PM in the contact's time zone. Stop on reply, bounce or meeting booked.
+Sending mailbox: nivrelostudio@gmail.com. Daily volume follows the "Daily volume ramp" in AGENT.md.
+Schedule: weekdays, 8 AM to 5 PM in the contact's time zone. Stop at once on any reply, bounce, "no" or call booked.
 
-Variables: `{{first_name}}`, `{{company}}`, and one custom field the agent fills per contact:
-`{{nivrelo_hook}}`: one specific sentence about them (their job post, funding, stack or service gap).
-Signature on every step: "Nandha" / "Nivrelo · nivrelo.pages.dev". These drafts must be rewritten in
-Nandha's own first-person voice (see the Voice section of AGENT.md) before they go into Apollo.
+Timing follows the "Sending cadence" in AGENT.md: email 1 on day 0, then retries 10, 50, 100 and 200
+working days after the one before, 5 emails at most, then the address is never emailed again.
+Apollo counts waits in calendar days, so the steps use 14, 70, 140 and 280 days (about the same
+in working days). Retries go in the same thread.
+
+Every email follows AGENT.md: Voice rule, Optimistic tone (what they gain, no fear hooks) and
+Landing clients (fresh signals first, a named person, one easy yes and no meeting ask in email 1,
+every retry adds something new). Sign "Nandha" then "Nivrelo · nivrelo.pages.dev". Each email
+ends with "If this isn't useful, just say so and I won't email again."
+
+Variables: `{{first_name}}`, `{{company}}`, and `{{nivrelo_hook}}`, one true, specific, upbeat
+sentence about them (their round, launch, hire or growth) that the agent writes per contact.
+The one-page test plan is a short free outline Nandha writes after a yes. The paid starter
+(Founding Client Program) is discussed on the call.
+
+The three inactive sequences inside Apollo (A, B, C) still hold the 18 Dec copy. Before any of them
+is switched on, replace their steps with the copy below (5 steps, waits 0/14/70/140/280 days), with
+Nandha confirming the change.
 
 ---
 
 ## A. Selenium to Playwright (migration)
-For: teams with Selenium / Cypress suites (mid-size tech, fintech, banking tech). Titles: QA Manager,
-QA Director, Engineering Manager, VP Engineering.
+For: SaaS and tech teams with Selenium or Cypress suites. Titles: QA lead, Engineering Manager,
+VP Engineering, CTO. Skip banking and insurance enterprises (see the Privacy rule).
 
-**Step 1, day 0. Subject: {{company}}'s Selenium suite, faster and stable**
-Hi {{first_name}}, {{nivrelo_hook}}
-Nivrelo moves Selenium suites to Playwright + TypeScript in stages, with both running side by side, so
-nothing is lost. Teams usually see shorter runs and far fewer flaky failures. Our Founding Client
-Program is a paid pilot: 10–15 of your tests migrated, with a before-and-after report, from ₹25,000
-($400–$700), plus 30 days of free fixes. Worth a 15-minute call?
+**Email 1, day 0. Subject: playwright for {{company}}'s selenium tests**
+Hi {{first_name}},
 
-**Step 2, day 3. Reply in the same thread**
-Hi {{first_name}}, bumping this in case it got buried. Happy to share how we'd pick the first 10–15
-tests to migrate for {{company}}.
+{{nivrelo_hook}} I'm Nandha, I run Nivrelo, a small test automation studio. I move Selenium suites to Playwright and TypeScript a batch at a time, with the old suite running alongside, so your team gets faster, steadier runs without a big switch-over day.
 
-**Step 3, day 7. Subject: before / after**
-Hi {{first_name}}, one concrete idea: we take your slowest, flakiest Selenium tests, rewrite them in
-Playwright, and show you the run time and pass rate side by side. If it doesn't help, you've spent a
-fortnight, not a quarter. Open to it?
+The starter is a fixed ₹25,000 (about $450) for your first 10 to 15 tests, with a before and after report and 30 days of free fixes. Shall I send you a one-page plan for which tests I'd move first?
 
-**Step 4, day 14. Reply in thread**
-Last note from me. If migration isn't a priority right now, no problem. If that changes, we're a
-message away.
+If this isn't useful, just say so and I won't email again.
+
+**Email 2, +10 working days (same thread): one test idea**
+Hi {{first_name}},
+
+One idea for {{company}}: start with the tests that fail now and then for no clear reason. Playwright's built-in waiting and traces usually turn those into tests people trust again, which makes a nice quick win to show the team.
+
+Happy to list the first 5 I'd pick if you tell me roughly how the suite is laid out.
+
+If this isn't useful, just say so and I won't email again.
+
+**Email 3, +50 working days (same thread): the EN Mathura result**
+Hi {{first_name}},
+
+A quick example of my work: for EN Mathura Gold Jewellery I run Playwright tests against their live store, so every release goes out with browsing and checkout already checked. The same setup would suit {{company}}'s web app.
+
+Shall I send over that one-page plan for your suite?
+
+If this isn't useful, just say so and I won't email again.
+
+**Email 4, +100 working days (same thread): a question about releases**
+Hi {{first_name}},
+
+Curious how releases run at {{company}} these days. Do the Selenium tests run on every change, or mostly before a bigger release? Either way, I'd be glad to suggest one small step that would make the runs quicker.
+
+If this isn't useful, just say so and I won't email again.
+
+**Email 5, +200 working days (same thread): last note**
+Hi {{first_name}},
+
+This is my last note. If a move to Playwright ever lands on the roadmap, I'd be glad to help, and the free one-page plan is still on offer. All the best with the next releases.
 
 ---
 
-## B. Your QA gap (new automation)
+## B. New test automation (startups and newly funded teams)
 For: startups, SaaS and newly funded companies hiring QA or with no automation. Titles: CTO,
 technical founder, VP Engineering, Engineering Manager.
 
-**Step 1, day 0. Subject: {{company}}: automated tests on your key flows in 10 days**
-Hi {{first_name}}, {{nivrelo_hook}}
-Nivrelo sets up Playwright tests on your 10–15 most important flows, running in CI on every pull
-request, with reports, docs and a demo for your team. For our first three clients it's a paid proof of
-concept from ₹25,000 ($400–$700), with 30 days of free fixes. Open to a 15-minute call?
+**Email 1, day 0. Subject: playwright tests for {{company}}**
+Hi {{first_name}},
 
-**Step 2, day 3. Reply in thread**
-Hi {{first_name}}, bumping this. Happy to send a short video of what week one would look like for
-{{company}}.
+{{nivrelo_hook}} I'm Nandha, I run Nivrelo, a small test automation studio. I set up Playwright tests on a product's 10 to 15 most important flows and run them on every pull request, so the team ships each change already checked.
 
-**Step 3, day 7. Subject: one live example**
-Hi {{first_name}}, here's one: for EN Mathura Gold Jewellery we run Playwright tests on the live store,
-so a broken checkout gets caught before customers see it. Same idea for {{company}}'s core flows.
-Worth a quick chat?
+For my first few clients it's a fixed ₹25,000 (about $450), with 30 days of free fixes. Shall I send you a one-page test plan for your main flows?
 
-**Step 4, day 14. Reply in thread**
-Last note from me. If automated tests aren't a priority now, no problem at all. If that changes,
-we're a message away.
+If this isn't useful, just say so and I won't email again.
+
+**Email 2, +10 working days (same thread): one test idea**
+Hi {{first_name}},
+
+The first test I'd write for {{company}}: a new user signing up and reaching the first useful screen, checked on every pull request in a couple of minutes. It's the journey that matters most for growth, and it's quick to set up.
+
+Happy to share the next 4 I'd add after that.
+
+If this isn't useful, just say so and I won't email again.
+
+**Email 3, +50 working days (same thread): the EN Mathura result**
+Hi {{first_name}},
+
+One example of my work: for EN Mathura Gold Jewellery I run Playwright tests against their live store, so every release goes out with browsing and checkout already checked. I'd set up the same for {{company}}'s core flows.
+
+Shall I send that one-page test plan?
+
+If this isn't useful, just say so and I won't email again.
+
+**Email 4, +100 working days (same thread): a question about releases**
+Hi {{first_name}},
+
+How do releases go at {{company}} right now? Does someone click through the app before each deploy, or is part of it automated already? I'm asking because the answer usually shows the one flow worth automating first, and I'm happy to point it out.
+
+If this isn't useful, just say so and I won't email again.
+
+**Email 5, +200 working days (same thread): last note**
+Hi {{first_name}},
+
+Last note from me. If automated tests move up the list later, I'd be glad to help, and the free one-page plan is still on offer. Good luck with everything you're shipping.
 
 ---
 
-## C. White-label QA (agencies)
-For: software agencies under 100 staff with no QA automation service. Titles: founder, CEO, CTO, delivery head.
+## C. White-label testing (agencies)
+For: software agencies under 100 staff with no test automation service. Titles: founder, CEO, CTO,
+delivery head.
 
-**Step 1, day 0. Subject: white-label test automation for {{company}} projects**
-Hi {{first_name}}, {{nivrelo_hook}}
-Nivrelo can be your behind-the-scenes test team: Playwright and Appium tests for your client
-projects, wired into CI and maintained, invoiced to {{company}} at ₹1,000 ($25) an hour. You sell
-tested releases without hiring. Could we try it on one current project?
+**Email 1, day 0. Subject: testing help for {{company}} projects**
+Hi {{first_name}},
 
-**Step 2, day 4. Reply in thread**
-Hi {{first_name}}, bumping this. Is there a client project going live soon where a test suite would
-help?
+{{nivrelo_hook}} I'm Nandha, I run Nivrelo, a small test automation studio. I'd like to be the test person on your client projects: Playwright or Appium tests wired into your CI and kept green, billed to {{company}} at ₹1,000 an hour, so you can offer tested releases without hiring.
 
-**Step 3, day 10. Reply in thread**
-Last note from me. If you ever need QA automation capacity for a client, we're a message away.
+Shall I send a one-page test plan for one of your current projects?
+
+If this isn't useful, just say so and I won't email again.
+
+**Email 2, +10 working days (same thread): one idea**
+Hi {{first_name}},
+
+One idea: take the project you're handing over next, and I'll cover its signup, login and main user journey, so the handover comes with a test report your client can see. It's a nice extra at delivery.
+
+Happy to sketch what that would cover if you tell me what the project is.
+
+If this isn't useful, just say so and I won't email again.
+
+**Email 3, +50 working days (same thread): the EN Mathura result**
+Hi {{first_name}},
+
+A quick example: for EN Mathura Gold Jewellery I run Playwright tests against their live store, so each release goes out with browsing and checkout already checked. I can do the same on {{company}}'s client builds, under your name.
+
+Shall I send a one-page plan for one project?
+
+If this isn't useful, just say so and I won't email again.
+
+**Email 4, +100 working days (same thread): a question**
+Hi {{first_name}},
+
+How does testing work on your projects today? Does the dev team check before handover, or does the client do the last round? Either way, I'd be glad to suggest where tests would save your team the most time.
+
+If this isn't useful, just say so and I won't email again.
+
+**Email 5, +200 working days (same thread): last note**
+Hi {{first_name}},
+
+Last note from me. Whenever a client project needs test automation, I'd be glad to help, and the free one-page plan is still on offer. Wishing {{company}} a great year of launches.
 
 ---
 
-## What the agent does each run once this is live
-1. Find leads (AGENT.md), then use Apollo to find the named decision-maker and a verified work email.
-2. Skip anyone without a verified email, anyone already in Apollo or the Pipeline sheet, and
-   anyone in a "do not contact" list.
-3. Create the contact in Apollo with `nivrelo_hook` filled, add it to sequence A, B or C, and log the
-   row in the Pipeline sheet with Status "Contacted" and Next date = step 2's date.
-4. Report replies and booked calls in the thread. The founder answers replies himself.
+## Gmail retries (what the 9:37 AM run sends today)
+Gmail is the live channel; Apollo stays off. When a lead's "Next try" date is due, the morning run
+writes that try's email by hand in the same Gmail thread, using the theme above for that try number
+(2 = one test idea for their product, 3 = the EN Mathura result, 4 = a question about their release
+process, 5 = a friendly last note) and the lead's own details. Never "just bumping this", never a
+copy of the template word for word.
+
+## What the agent does each run once Apollo is live
+1. Find leads (AGENT.md). Use Apollo only for Fit 4 or 5 leads due within 3 working days, one
+   contact per company, to find a named decision-maker with a verified work email.
+2. Skip anyone without a verified email, anyone already in Apollo or the Pipeline sheet, and anyone
+   in a "do not contact" list.
+3. Create the contact with `nivrelo_hook` filled, add it to sequence A, B or C, and log the row in
+   the Pipeline sheet (Status "Contacted", Tries, Last emailed).
+4. Report replies in the thread with a ready Gmail draft. Nandha sends replies personally.
 
 ## Not automated
-Upwork, Fiverr and Contra bids stay manual: the agent drafts each proposal in the sheet, and the founder
-submits it. Those platforms allow proposals only from the account owner, and the agent has no access
-to them.
+Upwork, Fiverr and Contra bids stay manual: the agent drafts each proposal in the sheet, and Nandha
+submits it.

@@ -33,7 +33,7 @@ Nivrelo sales pipeline sheet. It never sends anything on its own: the founder re
 
 ## How it runs
 
-- **Schedule:** every weekday morning (currently 8:42 AM IST), as a scheduled Claude task.
+- **Schedule:** 2 runs a day, every day (8:42 AM and 4:42 PM IST), as a scheduled Claude task.
 - **Target:** about 15 new qualified leads per run until the database reaches 100 companies, then 10.
 - **Free sources only:** public web pages, free job boards, free funding news and public marketplace
   posts. No paid credits (no Apollo enrichment or email reveals, no Upwork Connects) until the founder
