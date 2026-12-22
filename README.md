@@ -5,7 +5,7 @@ and test automation consultancy (https://nivrelo.pages.dev/).
 
 The agent runs on Claude. It looks for companies with a real, visible test automation problem,
 qualifies them, writes a short personalised first message for each one, and adds them to the
-Nivrelo sales pipeline sheet. It never sends anything on its own: the founder reviews and sends.
+Nivrelo sales pipeline sheet. Clean, approved first emails and follow-ups go out automatically; anything doubtful waits for Nandha.
 
 ## What's in this repo
 
@@ -25,7 +25,7 @@ Nivrelo sales pipeline sheet. It never sends anything on its own: the founder re
    - **A. Selenium to Playwright**: migration for teams with slow or flaky suites.
    - **B. Your QA gap**: new automation for startups and newly funded teams.
    - **C. White-label QA**: behind-the-scenes test automation for agencies.
-   Messages are written in the founder's own first-person voice, plain and short, with no AI-sounding phrases.
+   Messages are written in Nandha's own first-person voice, plain and short, with no AI-sounding phrases.
 4. **Logs** each lead as a new row in the pipeline sheet (never overwrites or deletes rows, never
    adds a company twice).
 5. **Reports** a short summary: new leads, top 3, and follow-ups that are due. On Fridays it adds a
@@ -36,16 +36,17 @@ Nivrelo sales pipeline sheet. It never sends anything on its own: the founder re
 - **Schedule:** 2 runs a day, every day (8:42 AM and 4:42 PM IST), as a scheduled Claude task.
 - **Target:** about 15 new qualified leads per run until the database reaches 100 companies, then 10.
 - **Free sources only:** public web pages, free job boards, free funding news and public marketplace
-  posts. No paid credits (no Apollo enrichment or email reveals, no Upwork Connects) until the founder
+  posts. No paid credits (no Apollo enrichment or email reveals, no Upwork Connects) until Nandha
   lifts that rule.
 - **Public information only:** no scraping behind logins and no guessing personal emails.
-- **Nothing is sent automatically.** The Apollo sequences stay off until the founder connects Apollo and
-  approves each sequence by name. Even then, the agent only adds verified work contacts to an approved
-  sequence within its daily cap. Marketplace proposals always stay manual.
+- **What sends on its own:** first emails and cadence follow-ups, only to a named person with a verified
+  work email, using the exact approved message, within the daily cap, with no doubt flagged. Anything
+  doubtful becomes a Gmail draft for Nandha. Replies to prospects, DMs, marketplace proposals and forms
+  are always drafted for Nandha to send. The Apollo sequences stay off until Nandha approves each by name.
 - **Follow-ups:** at most 5 emails per address, with growing gaps (0, +10, +50, +100, +200 working
   days). Any reply, bounce or "no" stops them.
-- **Volume ramp:** new first emails start at 10 a day and rise weekly to a cap of 25, as long as
-  bounces stay under 3%.
+- **Daily cap:** up to 20 new first emails a day (never above 25 from the current Gmail mailbox),
+  paused if bounces pass 3%.
 
 ## How to command it
 

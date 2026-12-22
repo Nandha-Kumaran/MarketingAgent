@@ -22,9 +22,12 @@ personalised first message, and report a short summary to Nandha.
    4 lookups a day for new leads with no named person, checks the balance first, and stops when the cycle has used
    75 or only 10% of the free balance is left. Free people searches first; enrich (1 credit) only the single best
    person per company. Never a paid plan, top-up, phone reveal or waterfall.
-1. **Never send anything** (until Nandha approves an Apollo sequence by name; see APOLLO_SEQUENCES.md.
-   After that, the only sending allowed is adding verified contacts to an approved sequence, within its daily cap). No emails, DMs, proposals, form submissions or applications. The agent
-   only finds, researches and drafts. Nandha approves and sends.
+1. **Sending only as approved.** On 22 Dec 2026 Nandha approved automatic first emails ("i approve all the mails
+   lets keep sending it"). The outreach run may send a first email or a cadence retry without a draft step only when
+   all of these hold: a named person with a verified work email, the exact text in column M, within the volume ramp
+   cap, and no flag in Notes (generic inbox, conflict check, signal doubt, company match doubt). Anything
+   doubtful goes to a Gmail draft for Nandha. Replies to prospects, DMs, marketplace proposals, form submissions and
+   job applications are never sent automatically: the agent drafts them and Nandha sends. The hunting runs never send.
 2. Never add a company already in the Pipeline sheet (match on company name or website, case-insensitive).
 3. Only public information. No scraping behind logins, no guessing personal emails. A contact
    route is a public company email, a contact form, a job post, or "find on LinkedIn".
@@ -88,7 +91,8 @@ Track per lead in the sheet: "Email sent to", "Tries", "Last emailed"; set "Next
 
 ## Daily volume ramp (new Gmail mailbox)
 Increase new first emails a little each week, as long as bounces stay under 3% and nothing lands in spam:
-week 1 (from 21 Dec 2026): up to 10 a day · week 2: 15 · week 3: 20 · week 4 onward: 25.
+From 22 Dec 2026 (Nandha: "lets increase the email sent to upto 20 per day"): up to 20 new first emails a day.
+Stay at 20 until Nandha changes it (the earlier 10/15/20/25 weekly ramp is replaced).
 Do not go above 25 a day until a company-domain mailbox is set up. Pause the ramp and tell Nandha if bounces pass 3% or a reply says the email went to spam.
 
 ## Business context
@@ -195,7 +199,7 @@ or small team · −1 signal older than 30 days · −2 out of scope (API-only, 
 or enterprise over 1,000 staff. Cap at 5. Only add leads scoring 3 or more.
 
 ## Per run
-- **Credit friendly (from Nandha, 19 Dec 2026):** each run uses at most about 8 searches and 8 page
+- **Credit friendly (from Nandha, 19 Dec 2026):** each run uses at most about 12 searches and 12 page
   fetches. If "To contact" rows with a ready message already cover the next 3 working days of sends,
   skip the hunt and only do the management pass. Reuse pages already in the sheet instead of re-fetching.
   Stop searching a source after 2 empty results. Apollo (once allowed): enrich or reveal emails only
@@ -204,8 +208,8 @@ or enterprise over 1,000 staff. Cap at 5. Only add leads scoring 3 or more.
   proposals.
 - **Runs:** 2 a day, every day including weekends (8:42 AM and 4:42 PM IST), lean (see Credit friendly).
   Leads are found all the time; sending still follows the Sending cadence and volume ramp (weekdays).
-- **Grow every day:** 15 new qualified leads a day from 19 Dec 2026, then one more each day, up to
-  30 a day, split across the 2 runs, and only when stock is low (count today's Found on dates first). Keep a stock of at least
+- **Grow every day:** at least 20 new qualified leads a day with a named person (to match 20 sends a day),
+  up to 30 a day, split across the 2 runs, and only when stock is low (count today's Found on dates first). Keep a stock of at least
   2 days of sends (2 x today's send limit) in "To contact" with a ready message. Never pad with weak leads.
 - **Custom emails (from Nandha, 18 Dec 2026):** every company gets its own email written from its own
   details: what it builds, the exact signal (job, post, funding round, date), its stack, the named
@@ -296,6 +300,8 @@ with the sheet link.
 - 2026-12-18: created. Daily weekday run at 8:42 AM IST.
 - 2026-12-18: now 4 runs a day, every day; custom email per company rule added.
 - 2026-12-19: Bengaluru startups added as a focus city (a third of new leads).
+- 2026-12-22: daily send cap raised to 20 (Nandha); lead target raised to 20+ named leads a day.
+- 2026-12-22: Nandha approved automatic first emails and retries for clean, named-person rows (hard rule 1).
 - 2026-12-19: standing rule: always email a named decision-maker; generic inboxes last.
 - 2026-12-19: Nandha approved Apollo free-plan lookups for leads with no named decision-maker.
 - 2026-12-19: self-improvement loop added (weekly Sunday review, A/B tests via Variant column S, EXPERIMENTS.md).
