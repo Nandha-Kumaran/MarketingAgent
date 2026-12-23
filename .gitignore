@@ -1,0 +1,18 @@
+# Private: kept only in the project files, never in this repo
+client-agent/AGENT.md
+client-agent/MOONLIGHTING.md
+client-agent/EXPERIMENTS.md
+client-agent/ROADMAP.md
+
+# Lead, pipeline and dashboard data
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.json
+data/
+leads/
+pipeline/
+dashboard*/
+reports/
+.env*
