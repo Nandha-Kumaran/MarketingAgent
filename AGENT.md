@@ -91,8 +91,8 @@ Track per lead in the sheet: "Email sent to", "Tries", "Last emailed"; set "Next
 
 ## Daily volume ramp (new Gmail mailbox)
 Increase new first emails a little each week, as long as bounces stay under 3% and nothing lands in spam:
-From 22 Dec 2026 (Nandha: "lets increase the email sent to upto 20 per day"): up to 20 new first emails a day.
-Stay at 20 until Nandha changes it (the earlier 10/15/20/25 weekly ramp is replaced).
+Slow ramp chosen by Nandha on 23 Dec 2026, after Gmail blocked 10 of 20 sends on 22 Dec and hit its sending limit: no new first emails on 23 Dec; 5 a day from 24 Dec; then 2 more each day while nothing is blocked, up to 20 a day. If Gmail blocks a send or shows a limit warning, drop back to the last day's count that sent cleanly and hold it for 3 working days before ramping again. This replaces the 22 Dec "up to 20 a day" step.
+Hunting target follows the ramp: keep about 3 working days of ready rows at the current daily cap (not at 20).
 Do not go above 25 a day until a company-domain mailbox is set up. Pause the ramp and tell Nandha if bounces pass 3% or a reply says the email went to spam.
 
 ## Business context
@@ -317,3 +317,4 @@ with the sheet link.
 - 2026-12-18: Voice rule: write as Nandha in first person, plain and human; all drafts rewritten.
 - 2026-12-18: privacy rule, 5-try backoff cadence (0/+10/+50/+100/+200 working days), weekly volume ramp 10 to 25 a day.
 - 2026-12-18: added Nandha's AI agent building as a proof point (MarketingAgent repo, replies only).
+- 2026-12-23: Daily volume set to the slow ramp Nandha chose after Gmail blocks (0 on 23 Dec, 5 from 24 Dec, +2 a day up to 20); hunting stock now sized to the current cap.

@@ -45,8 +45,9 @@ Nivrelo sales pipeline sheet. Clean, approved first emails and follow-ups go out
   are always drafted for Nandha to send. The Apollo sequences stay off until Nandha approves each by name.
 - **Follow-ups:** at most 5 emails per address, with growing gaps (0, +10, +50, +100, +200 working
   days). Any reply, bounce or "no" stops them.
-- **Daily cap:** up to 20 new first emails a day (never above 25 from the current Gmail mailbox),
-  paused if bounces pass 3%.
+- **Daily cap:** a slow ramp to protect the Gmail mailbox: 5 new first emails a day, then 2 more each
+  day while nothing is blocked, up to 20 (never above 25 from the current mailbox). Any block or limit
+  warning drops it back and holds for 3 working days; bounces over 3% pause it.
 
 ## How to command it
 
