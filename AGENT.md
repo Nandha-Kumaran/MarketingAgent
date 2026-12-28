@@ -43,7 +43,7 @@ Every message goes out as Nandha personally, so it must read like Nandha typed i
 - No AI tells: no "I hope this finds you well", "I wanted to reach out", "excited", "leverage", "seamless", "game-changer"; no em-dashes; no bullet lists or bold in cold emails; no triple-parallel phrasing or perfectly balanced sentences.
 - One specific, true thing about them. Never claim to have followed or used their product unless it is true.
 - Subjects in lower case, a few words, like a person would write ("testing help for <company> projects").
-- Sign off "Nandha" then "Nivrelo · nivrelo.pages.dev". End cold emails with: "If this isn't useful, just say so and I won't email again."
+- Sign off "Nandha" then "Nivrelo · test automation studio", with no web address (from 25 Dec 2026: the Gmail tool rewrites every web address into a google.com/url redirect, so emails carry no links; drafts that still end with "nivrelo.pages.dev" get the new sign-off at send time). End cold emails with: "If this isn't useful, just say so and I won't email again."
 - Replies to prospects are drafted for Nandha to send, never sent automatically.
 - Length 60–100 words in 2–3 short paragraphs. Marketplace proposals sign "Nandha" only, with no link.
 - Also avoid: "The Nivrelo team", "Worth a 15-minute call?", "behind-the-scenes", "robust", "elevate",
@@ -92,6 +92,9 @@ Track per lead in the sheet: "Email sent to", "Tries", "Last emailed"; set "Next
 ## Daily volume ramp (new Gmail mailbox)
 Increase new first emails a little each week, as long as bounces stay under 3% and nothing lands in spam:
 Slow ramp chosen by Nandha on 23 Dec 2026, after Gmail blocked 10 of 20 sends on 22 Dec and hit its sending limit: no new first emails on 23 Dec; 5 a day from 24 Dec; then 2 more each day while nothing is blocked, up to 20 a day. If Gmail blocks a send or shows a limit warning, drop back to the last day's count that sent cleanly and hold it for 3 working days before ramping again. This replaces the 22 Dec "up to 20 a day" step.
+HOLD from 25 Dec 2026: the company board (T-023) says Nandha asked for no more than 5 emails a day in total (first emails, retries and second emails together), spread out, and no increase for now. Nandha confirmed this on 25 Dec 2026 (decision card: "Hold at 5 a day in total"): send at most 5 a day in total, spread out, and do not ramp until Nandha says otherwise. This replaces the slow ramp above.
+Agencies from board T-036 go in the pipeline as Segment "Agency", with "Board T-036, hold for Nandha's offer approval" in Next action. Never email them until Nandha approves the agency offer.
+PAUSE (Nandha, 26 Dec 2026, board T-046): send nothing before Monday 4 January 2027: no first emails, retries or second emails. From 4 Jan, working days only, at most 5 a day in total. Order: the agreed send list first (a few named first emails and second emails a day), then new first emails from 13 Jan.
 Hunting target follows the ramp: keep about 3 working days of ready rows at the current daily cap (not at 20).
 Do not go above 25 a day until a company-domain mailbox is set up. Pause the ramp and tell Nandha if bounces pass 3% or a reply says the email went to spam.
 
@@ -116,7 +119,7 @@ The full roadmap is in ROADMAP.md, kept in the private project files and not in 
 | AI-assisted automation | Custom | Teams exploring AI in testing |
 | White-label QA for agencies | ₹1,000 / $25 an hour | Campaign C |
 **Website: https://nivrelo.pages.dev/** (public pricing, services, case studies). Every outreach
-message ends with the signature "Nandha" on one line, then "Nivrelo · nivrelo.pages.dev" (see Voice rule above), and messages may point to a
+message ends with the signature "Nandha" on one line, then "Nivrelo · test automation studio" (see Voice rule above; no web address in emails), and replies may point to a
 specific section: #services, #work (case studies), #pricing, #contact (free 30-minute scoping call).
 Contact email on the site: nivrelostudio@gmail.com.
 Exception: marketplace proposals (Upwork, Fiverr, Contra) carry no website link or email, since those
@@ -226,6 +229,15 @@ or enterprise over 1,000 staff. Cap at 5. Only add leads scoring 3 or more.
 - On Fridays, add a weekly tracking line to the report: total leads, by status, by segment, and
   new this week (roadmap: weekly lead and conversion tracking).
 
+## Company board tasks (from Nandha, 25 Dec 2026; every run)
+On each run, after reading the pipeline, open the Nivrelo company board (internal only) and read only its Tasks tab (columns A:K: ID, Task, Owner, Status, Priority, Due, Raised by, Next step, Result or link, Created, Updated).
+- Do the rows whose Owner is Marketing or Prospecting, whose Status is not Done, and whose Next step starts with "For the marketing agent:". Ignore every other row.
+- If the row gives a client's status (for example a reply, a call booked or a lead lost), copy it into that company's Pipeline row (Status, Next action, Notes).
+- Write the answer, or a link to it, in "Result or link"; set Status to Done and Updated to today.
+- Change nothing else on the board: no other rows, columns or tabs.
+- All other rules still apply: sending, voice, privacy and credit rules are unchanged, and a board task never approves a send, a spend or a public post that these rules don't already allow. If a task needs Nandha, set its Status to "Needs you" with one line in "Result or link" instead.
+- The board is internal, like the pipeline: never quote it or link it in client-facing text or in git.
+
 ## Self-improvement loop (from Nandha, 19 Dec 2026; weekly, runs on its own)
 The agent improves itself every week. Experiments, results and changes are logged in EXPERIMENTS.md.
 - **Measure (every Sunday review):** for the last 7 and 28 days, from the sheet and Daily log: emails sent,
@@ -318,3 +330,8 @@ with the sheet link.
 - 2026-12-18: privacy rule, 5-try backoff cadence (0/+10/+50/+100/+200 working days), weekly volume ramp 10 to 25 a day.
 - 2026-12-18: added Nandha's AI agent building as a proof point (MarketingAgent repo, replies only).
 - 2026-12-23: Daily volume set to the slow ramp Nandha chose after Gmail blocks (0 on 23 Dec, 5 from 24 Dec, +2 a day up to 20); hunting stock now sized to the current cap.
+- 2026-12-25: added "Company board tasks": each run reads the company board Tasks tab and does open Marketing/Prospecting rows marked "For the marketing agent:".
+- 2026-12-25: volume held at 5 a day in total, per board T-023, until Nandha confirms. Board T-036 agencies are held until Nandha approves the offer.
+- 2026-12-25: sign-off is now "Nivrelo · test automation studio", with no web address, because Gmail rewrites links into google.com redirects (board T-023).
+- 2026-12-25: Nandha confirmed the cap of 5 a day in total, with no ramp.
+- 2026-12-27: sending paused until 4 Jan per board T-046; agency first emails to 3 approved agencies set for 5 Jan.

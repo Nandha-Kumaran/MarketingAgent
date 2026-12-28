@@ -34,7 +34,7 @@ Nivrelo sales pipeline sheet. Clean, approved first emails and follow-ups go out
 ## How it runs
 
 - **Schedule:** 2 runs a day, every day (8:42 AM and 4:42 PM IST), as a scheduled Claude task.
-- **Target:** about 15 new qualified leads per run until the database reaches 100 companies, then 10.
+- **Target:** keeps about 3 working days of ready, named leads at the current daily cap, and never pads with weak leads.
 - **Free sources only:** public web pages, free job boards, free funding news and public marketplace
   posts. No paid credits (no Apollo enrichment or email reveals, no Upwork Connects) until Nandha
   lifts that rule.
@@ -45,9 +45,9 @@ Nivrelo sales pipeline sheet. Clean, approved first emails and follow-ups go out
   are always drafted for Nandha to send. The Apollo sequences stay off until Nandha approves each by name.
 - **Follow-ups:** at most 5 emails per address, with growing gaps (0, +10, +50, +100, +200 working
   days). Any reply, bounce or "no" stops them.
-- **Daily cap:** a slow ramp to protect the Gmail mailbox: 5 new first emails a day, then 2 more each
-  day while nothing is blocked, up to 20 (never above 25 from the current mailbox). Any block or limit
-  warning drops it back and holds for 3 working days; bounces over 3% pause it.
+- **Daily cap:** at most 5 emails a day in total (first emails and follow-ups together), spread out,
+  with no ramp until Nandha says otherwise. Sending is paused until 4 January 2027.
+- **Task board:** each run also picks up open marketing tasks from Nivrelo's internal company board.
 
 ## How to command it
 
