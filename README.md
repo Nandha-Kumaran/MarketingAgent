@@ -1,7 +1,7 @@
 # MarketingAgent: Nivrelo Client Hunter
 
 An autonomous marketing agent that finds clients for **Nivrelo**, an AI-assisted quality engineering
-and test automation consultancy (https://nivrelo.pages.dev/).
+and test automation consultancy (https://nivrelostudio.com/).
 
 The agent runs on Claude. It looks for companies with a real, visible test automation problem,
 qualifies them, writes a short personalised first message for each one, and adds them to the
@@ -46,7 +46,8 @@ Nivrelo sales pipeline sheet. Clean, approved first emails and follow-ups go out
 - **Follow-ups:** at most 5 emails per address, with growing gaps (0, +10, +50, +100, +200 working
   days). Any reply, bounce or "no" stops them.
 - **Daily cap:** at most 5 emails a day in total (first emails and follow-ups together), spread out,
-  with no ramp until Nandha says otherwise. Sending is paused until 4 January 2027.
+  with no ramp until Nandha says otherwise. Sending is paused until 4 January 2027. From 13 January, new first emails are sent by the company team,
+  and this agent keeps finding leads, drafting and running the pipeline.
 - **Task board:** each run also picks up open marketing tasks from Nivrelo's internal company board.
 
 ## How to command it

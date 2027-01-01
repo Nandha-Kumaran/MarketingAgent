@@ -118,7 +118,7 @@ The full roadmap is in ROADMAP.md, kept in the private project files and not in 
 | Automation maintenance | ₹25,000–₹1L / month | The retainer every POC leads to |
 | AI-assisted automation | Custom | Teams exploring AI in testing |
 | White-label QA for agencies | ₹1,000 / $25 an hour | Campaign C |
-**Website: https://nivrelo.pages.dev/** (public pricing, services, case studies). Every outreach
+**Website: https://nivrelostudio.com/** (new address from 31 Dec 2026, board T-050; the old nivrelo.pages.dev is retired. Give it only in replies when a lead asks, from 3 Jan. Emails still carry no web address, and still go from nivrelostudio@gmail.com until 12 Jan) (public pricing, services, case studies). Every outreach
 message ends with the signature "Nandha" on one line, then "Nivrelo · test automation studio" (see Voice rule above; no web address in emails), and replies may point to a
 specific section: #services, #work (case studies), #pricing, #contact (free 30-minute scoping call).
 Contact email on the site: nivrelostudio@gmail.com.
@@ -335,3 +335,5 @@ with the sheet link.
 - 2026-12-25: sign-off is now "Nivrelo · test automation studio", with no web address, because Gmail rewrites links into google.com redirects (board T-023).
 - 2026-12-25: Nandha confirmed the cap of 5 a day in total, with no ramp.
 - 2026-12-27: sending paused until 4 Jan per board T-046; agency first emails to 3 approved agencies set for 5 Jan.
+- 2026-12-31: website moved to nivrelostudio.com (board T-050). Emails unchanged: no web address, sent from nivrelostudio@gmail.com until 12 Jan.
+- 2027-01-01: board T-051 (Sales, from Nandha 31 Dec): until 12 Jan sends stay from nivrelostudio@gmail.com as Nandha. From 13 Jan the company team sends new first emails from a team mailbox (2 a day at first), so this agent and the outreach thread do NOT send new first emails from 13 Jan; keep finding leads, drafting and keeping the pipeline. Every email, including 4 to 12 Jan, uses a fresh fact about the company, one need, nothing they already have. Board T-052: never call Nivrelo a partner of any company (BrowserStack, TestMu AI etc.) until one accepts in writing.
